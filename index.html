@@ -39,30 +39,45 @@ const EXERCISES = {
     exercises:[
       { name:'Goblet Squat', muscle:'Quads & Glutes', muscleEmoji:'🦵', equipment:'One dumbbell',
         tiers:{ light:{sets:2,reps:8}, normal:{sets:3,reps:10}, push:{sets:3,reps:12} }, rest:'60-90 seconds',
+        cue:'Chest tall, heels planted — lower until thighs are parallel to floor',
+        gifUrl:'https://static.exercisedb.dev/media/yn8yg1r.gif',
+        weights:{ female:{beginner:'6–8 kg',intermediate:'10–14 kg',advanced:'16–22 kg'}, male:{beginner:'12–16 kg',intermediate:'18–24 kg',advanced:'26–36 kg'} },
         form:'Hold a dumbbell vertically at your chest with both hands. Stand with feet shoulder-width apart, toes turned slightly out. Lower yourself down until your thighs are parallel to the floor, keeping your chest tall and knees tracking over your toes. Push through your heels to stand back up.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+goblet+squat+form+beginner+tutorial',
         mistake:'Letting your heels lift off the floor — keep them planted the whole time.',
         alternative:'Bodyweight squat (same movement, no weight)' },
       { name:'Romanian Deadlift (Dumbbell)', muscle:'Hamstrings & Glutes', muscleEmoji:'🦵', equipment:'Two dumbbells',
         tiers:{ light:{sets:2,reps:8}, normal:{sets:3,reps:10}, push:{sets:3,reps:12} }, rest:'60-90 seconds',
+        cue:'Hinge at hips, back flat — feel the stretch in your hamstrings, then squeeze glutes to stand',
+        gifUrl:'https://static.exercisedb.dev/media/rR0LJzx.gif',
+        weights:{ female:{beginner:'6–10 kg/hand',intermediate:'12–16 kg/hand',advanced:'18–24 kg/hand'}, male:{beginner:'12–18 kg/hand',intermediate:'20–28 kg/hand',advanced:'30–42 kg/hand'} },
         form:'Hold a dumbbell in each hand in front of your thighs. Stand tall, feet hip-width apart. Hinge at your hips — push them back while letting the dumbbells slide down your legs. Keep your back flat and knees slightly bent. Lower until you feel a stretch in your hamstrings, then squeeze your glutes to stand back up.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+dumbbell+romanian+deadlift+form+beginner+tutorial',
         mistake:'Rounding your lower back — imagine you have a straight rod along your spine.',
         alternative:'Bodyweight good mornings (same hinge movement, hands on hips)' },
       { name:'Dumbbell Lunges', muscle:'Quads, Glutes & Balance', muscleEmoji:'🦵', equipment:'Two dumbbells (or bodyweight)',
         tiers:{ light:{sets:2,reps:'8 each leg'}, normal:{sets:3,reps:'10 each leg'}, push:{sets:3,reps:'12 each leg'} }, rest:'60-90 seconds',
+        cue:'Step forward, front knee above ankle — push through front heel to stand',
+        gifUrl:'https://static.exercisedb.dev/media/RRWFUcw.gif',
+        weights:{ female:{beginner:'4–6 kg/hand',intermediate:'8–12 kg/hand',advanced:'14–18 kg/hand'}, male:{beginner:'8–12 kg/hand',intermediate:'14–18 kg/hand',advanced:'20–28 kg/hand'} },
         form:'Stand tall with dumbbells at your sides. Step one foot forward about 2 feet and lower your back knee toward the floor. Your front thigh should be parallel to the floor and your front knee should stay above your ankle — not past your toes. Push off your front foot to return to standing.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+dumbbell+lunge+form+beginner+tutorial',
         mistake:'Leaning your torso too far forward — keep your chest up and core tight.',
         alternative:'Bodyweight lunges (same movement, no weight)' },
       { name:'Glute Bridge', muscle:'Glutes & Hamstrings', muscleEmoji:'🦵', equipment:'No equipment (mat optional)',
         tiers:{ light:{sets:2,reps:12}, normal:{sets:3,reps:15}, push:{sets:4,reps:15} }, rest:'45-60 seconds',
+        cue:'Drive through heels, squeeze glutes at top and hold 1–2 seconds',
+        gifUrl:'https://static.exercisedb.dev/media/u0cNiij.gif',
+        weights:{ female:{beginner:'Bodyweight',intermediate:'10 kg plate on hips',advanced:'15–20 kg plate'}, male:{beginner:'Bodyweight',intermediate:'15 kg plate on hips',advanced:'20–30 kg plate'} },
         form:'Lie on your back with knees bent and feet flat on the floor, hip-width apart. Drive through your heels to lift your hips up until your body forms a straight line from shoulders to knees. Squeeze your glutes hard at the top for 1-2 seconds, then slowly lower back down.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+glute+bridge+form+beginner+tutorial',
         mistake:'Hyperextending your lower back at the top — stop when your hips are level with your shoulders and knees.',
         alternative:'Single-leg glute bridge (one foot on the floor for extra challenge)' },
       { name:'Standing Calf Raises', muscle:'Calves', muscleEmoji:'🦵', equipment:'No equipment (step optional)',
         tiers:{ light:{sets:2,reps:15}, normal:{sets:3,reps:20}, push:{sets:3,reps:25} }, rest:'30-45 seconds',
+        cue:'Rise as high as possible, lower slowly — the down phase matters as much as the up',
+        gifUrl:'https://static.exercisedb.dev/media/bJYHBIN.gif',
+        weights:{ female:{beginner:'Bodyweight',intermediate:'4–6 kg/hand',advanced:'8–12 kg/hand'}, male:{beginner:'Bodyweight',intermediate:'8–12 kg/hand',advanced:'14–20 kg/hand'} },
         form:'Stand with feet hip-width apart. Rise up onto your tiptoes as high as you can, squeezing your calves at the top. Slowly lower back to the floor with control — the lowering phase is just as important as going up. Hold a wall for balance if needed.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+standing+calf+raise+form+beginner+tutorial',
         mistake:'Bouncing up and down — slow and controlled gives much better results.',
@@ -77,30 +92,45 @@ const EXERCISES = {
     exercises:[
       { name:'Dumbbell Bench Press', muscle:'Chest & Triceps', muscleEmoji:'🏋️', equipment:'Two dumbbells, bench',
         tiers:{ light:{sets:2,reps:8}, normal:{sets:3,reps:10}, push:{sets:4,reps:10} }, rest:'90 seconds',
+        cue:'Elbows at 45°, lower to chest, press straight up over your sternum',
+        gifUrl:'https://static.exercisedb.dev/media/SpYC0Kp.gif',
+        weights:{ female:{beginner:'5–7 kg/hand',intermediate:'8–12 kg/hand',advanced:'14–18 kg/hand'}, male:{beginner:'10–14 kg/hand',intermediate:'16–22 kg/hand',advanced:'24–32 kg/hand'} },
         form:'Sit on a bench with a dumbbell on each knee. Lie back and bring the dumbbells up to chest level, palms facing forward. Press them straight up over your chest until your arms are almost fully extended. Slowly lower them back to your chest with control.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+dumbbell+bench+press+form+beginner+tutorial',
         mistake:'Flaring your elbows out to the sides — keep them at about 45-60 degrees from your body to protect your shoulders.',
         alternative:'Floor press (same movement lying on the floor — safer for beginners)' },
       { name:'Dumbbell Shoulder Press', muscle:'Shoulders & Triceps', muscleEmoji:'💪', equipment:'Two dumbbells, bench or chair',
         tiers:{ light:{sets:2,reps:8}, normal:{sets:3,reps:10}, push:{sets:3,reps:12} }, rest:'60-90 seconds',
+        cue:'Core tight, press straight up — avoid arching your lower back',
+        gifUrl:'https://static.exercisedb.dev/media/A6wtbuL.gif',
+        weights:{ female:{beginner:'3–5 kg/hand',intermediate:'6–9 kg/hand',advanced:'10–14 kg/hand'}, male:{beginner:'6–10 kg/hand',intermediate:'12–18 kg/hand',advanced:'20–28 kg/hand'} },
         form:"Sit upright on a bench with a dumbbell in each hand at shoulder height, palms facing forward. Press both dumbbells straight up until your arms are extended overhead (don't lock out elbows). Slowly lower them back to shoulder height.",
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+dumbbell+shoulder+press+form+beginner+tutorial',
         mistake:'Arching your lower back — keep your core tight and back straight throughout.',
         alternative:'Seated Arnold press (same but rotate your palms — great for beginners)' },
       { name:'Dumbbell Lateral Raise', muscle:'Side Shoulders', muscleEmoji:'💪', equipment:'Two light dumbbells',
         tiers:{ light:{sets:2,reps:10}, normal:{sets:3,reps:12}, push:{sets:3,reps:15} }, rest:'45-60 seconds',
+        cue:'Slight elbow bend, raise arms to shoulder height — slow beats heavy',
+        gifUrl:'https://static.exercisedb.dev/media/DsgkuIt.gif',
+        weights:{ female:{beginner:'2–3 kg/hand',intermediate:'4–6 kg/hand',advanced:'7–10 kg/hand'}, male:{beginner:'4–6 kg/hand',intermediate:'7–10 kg/hand',advanced:'12–16 kg/hand'} },
         form:"Stand with dumbbells at your sides, palms facing your body. With a slight bend in your elbows, raise both arms out to the sides until they're at shoulder height — like a bird spreading wings. Lower them slowly back down.",
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+dumbbell+lateral+raise+form+beginner+tutorial',
         mistake:"Using momentum to swing the weights up — slower is better. If you're swinging, go lighter.",
         alternative:'Cable lateral raise or resistance band lateral raise' },
       { name:'Incline Dumbbell Press', muscle:'Upper Chest', muscleEmoji:'🏋️', equipment:'Two dumbbells, incline bench',
         tiers:{ light:{sets:2,reps:8}, normal:{sets:3,reps:10}, push:{sets:3,reps:12} }, rest:'60-90 seconds',
+        cue:'30–45° bench, lower to upper chest — no higher than 45° incline',
+        gifUrl:'https://static.exercisedb.dev/media/ns0SIbU.gif',
+        weights:{ female:{beginner:'5–7 kg/hand',intermediate:'8–12 kg/hand',advanced:'12–16 kg/hand'}, male:{beginner:'8–12 kg/hand',intermediate:'14–20 kg/hand',advanced:'22–28 kg/hand'} },
         form:"Set the bench to about a 30-45 degree incline. Sit back with dumbbells at chest level. Press them up at a slight angle toward the ceiling. Lower slowly back to your upper chest.",
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+incline+dumbbell+press+form+beginner+tutorial',
         mistake:'Setting the incline too steep (above 45°) — this shifts too much work to your shoulders.',
         alternative:'Push-ups with feet elevated on a chair (targets upper chest without a bench)' },
       { name:'Tricep Dips (Bench)', muscle:'Triceps', muscleEmoji:'💪', equipment:'Bench or sturdy chair',
         tiers:{ light:{sets:2,reps:8}, normal:{sets:3,reps:10}, push:{sets:3,reps:15} }, rest:'60 seconds',
+        cue:'Back close to bench, lower until upper arms parallel — elbows go back not out',
+        gifUrl:'https://static.exercisedb.dev/media/Wgbn9qo.gif',
+        weights:{ female:{beginner:'Bodyweight (bend knees)',intermediate:'Bodyweight (legs extended)',advanced:'Add weight on lap'}, male:{beginner:'Bodyweight (bend knees)',intermediate:'Bodyweight (legs extended)',advanced:'Add weight plate on lap'} },
         form:'Place your hands on the edge of a bench behind you, fingers pointing forward. Extend your legs in front of you (or bend them for easier). Lower your body by bending your elbows until your upper arms are parallel to the floor. Push back up to the start.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+bench+dips+tricep+form+beginner+tutorial',
         mistake:'Letting your hips drift too far from the bench — keep your back close to the bench edge.',
@@ -115,30 +145,45 @@ const EXERCISES = {
     exercises:[
       { name:'Dumbbell Row', muscle:'Back & Biceps', muscleEmoji:'🔙', equipment:'One dumbbell, bench',
         tiers:{ light:{sets:2,reps:'8 each side'}, normal:{sets:3,reps:'10 each side'}, push:{sets:4,reps:'10 each side'} }, rest:'60-90 seconds',
+        cue:'Drive your elbow to the ceiling — think about squeezing your shoulder blade back',
+        gifUrl:'https://static.exercisedb.dev/media/C0MA9bC.gif',
+        weights:{ female:{beginner:'6–10 kg',intermediate:'12–16 kg',advanced:'18–24 kg'}, male:{beginner:'12–18 kg',intermediate:'20–26 kg',advanced:'28–38 kg'} },
         form:'Place your left hand and knee on a bench for support. Hold a dumbbell in your right hand, arm hanging straight down. Pull the dumbbell up toward your hip — think about driving your elbow up to the ceiling. Lower slowly. Switch sides.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+dumbbell+row+form+beginner+tutorial',
         mistake:'Rotating your torso to "help" lift the weight — keep your back flat and still.',
         alternative:'Seated cable row or resistance band row' },
       { name:'Lat Pulldown (Cable Machine)', muscle:'Lats & Upper Back', muscleEmoji:'🔙', equipment:'Cable machine with lat bar',
         tiers:{ light:{sets:2,reps:8}, normal:{sets:3,reps:10}, push:{sets:3,reps:12} }, rest:'60-90 seconds',
+        cue:'Pull bar to upper chest, lean slightly back — squeeze shoulder blades together',
+        gifUrl:'https://static.exercisedb.dev/media/LEprlgG.gif',
+        weights:{ female:{beginner:'15–20 kg',intermediate:'22–30 kg',advanced:'32–45 kg'}, male:{beginner:'25–35 kg',intermediate:'40–55 kg',advanced:'60–80 kg'} },
         form:'Sit at the lat pulldown machine and grab the bar slightly wider than shoulder-width, palms facing away. Lean back slightly and pull the bar down to your upper chest while squeezing your shoulder blades together. Slowly let it rise back up.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+lat+pulldown+form+beginner+tutorial',
         mistake:'Pulling the bar all the way to your stomach or behind your neck — stop at your upper chest.',
         alternative:'Resistance band lat pulldown (attach a band overhead and pull down)' },
       { name:'Dumbbell Bicep Curl', muscle:'Biceps', muscleEmoji:'💪', equipment:'Two dumbbells',
         tiers:{ light:{sets:2,reps:10}, normal:{sets:3,reps:12}, push:{sets:3,reps:15} }, rest:'45-60 seconds',
+        cue:'Elbows glued to your sides — curl all the way up, lower all the way down',
+        gifUrl:'https://static.exercisedb.dev/media/NbVPDMW.gif',
+        weights:{ female:{beginner:'4–6 kg/hand',intermediate:'7–10 kg/hand',advanced:'10–14 kg/hand'}, male:{beginner:'8–12 kg/hand',intermediate:'14–18 kg/hand',advanced:'20–26 kg/hand'} },
         form:'Stand tall holding a dumbbell in each hand, arms hanging at your sides, palms facing forward. Keeping your elbows close to your body, curl the weights up toward your shoulders. Squeeze at the top, then slowly lower back down.',
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+dumbbell+bicep+curl+form+beginner+tutorial',
         mistake:"Swinging your body to lift the weight — if you need to swing, go lighter.",
         alternative:'Hammer curls (palms facing each other — works slightly different part of bicep)' },
       { name:'Face Pull (Cable or Band)', muscle:'Rear Shoulders & Rotator Cuff', muscleEmoji:'🔙', equipment:'Cable machine with rope OR resistance band',
         tiers:{ light:{sets:2,reps:12}, normal:{sets:3,reps:15}, push:{sets:3,reps:20} }, rest:'45-60 seconds',
+        cue:'Elbows at shoulder height, pull apart at face level — feel it in the back of your shoulders',
+        gifUrl:'https://static.exercisedb.dev/media/mu5Guxt.gif',
+        weights:{ female:{beginner:'8–12 kg',intermediate:'14–18 kg',advanced:'20–28 kg'}, male:{beginner:'12–18 kg',intermediate:'20–28 kg',advanced:'30–42 kg'} },
         form:"Attach a rope to a cable machine at face height (or tie a band to a door handle). Pull the rope toward your face, separating your hands as you pull — elbows should be at shoulder height. Squeeze your shoulder blades together at the end.",
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+face+pull+form+beginner+tutorial',
         mistake:'Pulling with your biceps instead of your rear delts — focus on squeezing the back of your shoulders.',
         alternative:'Band pull-aparts (hold a band in front and pull it apart at chest height)' },
       { name:'Plank', muscle:'Core', muscleEmoji:'💪', equipment:'No equipment (mat optional)',
         tiers:{ light:{sets:2,reps:'20 sec hold'}, normal:{sets:3,reps:'30 sec hold'}, push:{sets:3,reps:'45 sec hold'} }, rest:'45-60 seconds',
+        cue:'Straight line head to heels — squeeze core, glutes and breathe steadily',
+        gifUrl:'https://static.exercisedb.dev/media/VBAWRPG.gif',
+        weights:{ female:{beginner:'Bodyweight — focus on form',intermediate:'Bodyweight — extend time',advanced:'Add weight plate on back'}, male:{beginner:'Bodyweight — focus on form',intermediate:'Bodyweight — extend time',advanced:'Add weight plate on back'} },
         form:"Start in a push-up position but rest on your forearms instead of hands. Your body should form a straight line from head to heels. Squeeze your core, glutes, and thighs. Keep your hips level — don't let them sag. Breathe steadily.",
         youtubeLink:'https://www.youtube.com/results?search_query=how+to+plank+proper+form+beginner+tutorial',
         mistake:"Holding your breath or letting your lower back sag — if you're sagging, drop to your knees.",
@@ -153,12 +198,14 @@ const EXERCISES = {
 function getWeekKey() {
   const now = new Date();
   const d = new Date(now);
-  d.setDate(d.getDate() - d.getDay()); // Sunday start
+  d.setDate(d.getDate() - d.getDay());
   d.setHours(0,0,0,0);
   return d.toISOString().split('T')[0];
 }
 function loadState() { try { const s = localStorage.getItem('trainer_v2'); return s ? JSON.parse(s) : null; } catch { return null; } }
 function saveState(s) { try { localStorage.setItem('trainer_v2', JSON.stringify(s)); } catch {} }
+function loadProfile() { try { const p = localStorage.getItem('trainer_profile'); return p ? JSON.parse(p) : { gender:'female', level:'beginner' }; } catch { return { gender:'female', level:'beginner' }; } }
+function saveProfile(p) { try { localStorage.setItem('trainer_profile', JSON.stringify(p)); } catch {} }
 function parseRestSeconds(str) { const m = (str||'').match(/(\d+)/); return m ? parseInt(m[1]) : 60; }
 
 function calculateIntensity(oura, feeling) {
@@ -194,10 +241,62 @@ function streakLabel(streak, weekNum) {
   return `Week ${weekNum} 🔥`;
 }
 
+const LEVEL_LABELS = { beginner:'Beginner', intermediate:'Intermediate', advanced:'Advanced' };
+const GENDER_LABELS = { female:'♀ Female', male:'♂ Male' };
+
+/* ═══════════════════════════════════════════════════════════════════
+   PROFILE SETTINGS (shown on Home)
+═══════════════════════════════════════════════════════════════════ */
+function ProfileSettings({ profile, onChange }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="mt-6">
+      <button onClick={()=>setOpen(o=>!o)}
+        className="w-full flex items-center justify-between px-4 py-3 rounded-xl tap-target"
+        style={{background:'rgba(255,255,255,0.04)',border:'1px solid rgba(255,255,255,0.06)',cursor:'pointer',color:'#94a3b8'}}>
+        <span className="text-sm">⚙️ Your profile — {GENDER_LABELS[profile.gender]} · {LEVEL_LABELS[profile.level]}</span>
+        <span style={{fontSize:12,transform:open?'rotate(180deg)':'none',transition:'transform 0.2s',display:'inline-block'}}>▼</span>
+      </button>
+      {open && (
+        <div className="mt-2 p-4 rounded-xl" style={{background:'#16213e',border:'1px solid rgba(255,255,255,0.08)'}}>
+          <div className="mb-4">
+            <div className="text-xs font-semibold uppercase tracking-widest mb-2" style={{color:'#94a3b8'}}>Gender (for weight suggestions)</div>
+            <div className="flex gap-2">
+              {['female','male'].map(g => (
+                <button key={g} onClick={()=>onChange({...profile, gender:g})}
+                  className="flex-1 py-2.5 rounded-xl text-sm font-semibold tap-target"
+                  style={{background:profile.gender===g?'rgba(0,212,170,0.2)':'rgba(255,255,255,0.04)',
+                          border:profile.gender===g?'2px solid #00d4aa':'2px solid rgba(255,255,255,0.08)',
+                          color:profile.gender===g?'#00d4aa':'#94a3b8',cursor:'pointer'}}>
+                  {GENDER_LABELS[g]}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div>
+            <div className="text-xs font-semibold uppercase tracking-widest mb-2" style={{color:'#94a3b8'}}>Experience level</div>
+            <div className="flex gap-2">
+              {['beginner','intermediate','advanced'].map(l => (
+                <button key={l} onClick={()=>onChange({...profile, level:l})}
+                  className="flex-1 py-2.5 rounded-xl text-xs font-semibold tap-target"
+                  style={{background:profile.level===l?'rgba(0,212,170,0.2)':'rgba(255,255,255,0.04)',
+                          border:profile.level===l?'2px solid #00d4aa':'2px solid rgba(255,255,255,0.08)',
+                          color:profile.level===l?'#00d4aa':'#94a3b8',cursor:'pointer'}}>
+                  {LEVEL_LABELS[l]}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /* ═══════════════════════════════════════════════════════════════════
    HOME SCREEN
 ═══════════════════════════════════════════════════════════════════ */
-function HomeScreen({ appState, onSelectDay }) {
+function HomeScreen({ appState, profile, onProfileChange, onSelectDay }) {
   const { completedDays={}, streak=0, weekNum=1 } = appState;
   const days = [EXERCISES.dayA, EXERCISES.dayB, EXERCISES.dayC];
   const completedCount = Object.values(completedDays).filter(Boolean).length;
@@ -207,7 +306,6 @@ function HomeScreen({ appState, onSelectDay }) {
     <div className="fade-in min-h-screen" style={{background:'#1a1a2e'}}>
       <div className="max-w-md mx-auto px-4 pt-8 pb-10">
 
-        {/* Header */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full mb-4"
             style={{background:'rgba(0,212,170,0.15)',border:'1px solid rgba(0,212,170,0.35)'}}>
@@ -222,7 +320,6 @@ function HomeScreen({ appState, onSelectDay }) {
           </p>
         </div>
 
-        {/* Progress bar */}
         <div className="mb-8">
           <div className="flex justify-between text-sm mb-2" style={{color:'#94a3b8'}}>
             <span>This week</span>
@@ -234,7 +331,6 @@ function HomeScreen({ appState, onSelectDay }) {
           </div>
         </div>
 
-        {/* Day cards */}
         <div className="space-y-4">
           {days.map(day => {
             const isDone = completedDays[day.id];
@@ -274,7 +370,9 @@ function HomeScreen({ appState, onSelectDay }) {
           })}
         </div>
 
-        <div className="mt-8 text-center">
+        <ProfileSettings profile={profile} onChange={onProfileChange} />
+
+        <div className="mt-6 text-center">
           <div className="inline-block px-5 py-3 rounded-2xl text-sm" style={{background:'rgba(255,255,255,0.04)',color:'#94a3b8',border:'1px solid rgba(255,255,255,0.06)'}}>
             💡 3 workouts a week is the sweet spot — rest days are when you actually grow!
           </div>
@@ -315,7 +413,6 @@ function CheckInScreen({ day, onStart, onBack }) {
         <h2 className="text-2xl font-bold mb-1" style={{color:'#e2e8f0'}}>Quick check-in</h2>
         <p className="text-sm mb-8" style={{color:'#94a3b8'}}>Takes under 30 seconds — helps us pick the right intensity for you.</p>
 
-        {/* Oura */}
         <div className="mb-8">
           <label className="block text-base font-semibold mb-1" style={{color:'#e2e8f0'}}>Oura Readiness Score <span style={{color:'#94a3b8',fontWeight:400}}>(optional)</span></label>
           <p className="text-xs mb-3" style={{color:'#94a3b8'}}>Open your Oura app → Home → find your Readiness score</p>
@@ -324,7 +421,6 @@ function CheckInScreen({ day, onStart, onBack }) {
             style={{background:'#16213e',border:'2px solid rgba(255,255,255,0.1)',color:'#e2e8f0',outline:'none',height:52}} />
         </div>
 
-        {/* Feeling */}
         <div className="mb-8">
           <label className="block text-base font-semibold mb-4" style={{color:'#e2e8f0'}}>How do you feel today?</label>
           <div className="grid grid-cols-3 gap-3">
@@ -339,7 +435,6 @@ function CheckInScreen({ day, onStart, onBack }) {
           </div>
         </div>
 
-        {/* Preview */}
         {meta && (
           <div className="mb-6 px-4 py-3 rounded-xl flex items-center gap-3" style={{background:meta.bg,border:`1px solid ${meta.color}44`}}>
             <span style={{fontSize:20}}>{meta.dot}</span>
@@ -416,7 +511,6 @@ function CelebrationScreen({ day, intensity, appState, onHome }) {
   const completedCount = Object.values(completedDays).filter(Boolean).length;
   const allDone = completedCount === 3;
   const meta = INTENSITY_META[intensity] || INTENSITY_META.normal;
-  const tierKey = meta.tier || 'normal';
   const exCount = day.exercises.length;
 
   const confettiColors = ['#00d4aa','#6366f1','#f59e0b','#f87171','#22c55e','#60a5fa'];
@@ -433,7 +527,6 @@ function CelebrationScreen({ day, intensity, appState, onHome }) {
 
   return (
     <div className="fade-in min-h-screen flex flex-col items-center" style={{background:'#1a1a2e',position:'relative',overflow:'hidden'}}>
-      {/* Confetti */}
       <div style={{position:'absolute',top:0,left:0,right:0,height:200,pointerEvents:'none',overflow:'hidden'}}>
         {confettiPieces.map((p,i) => (
           <div key={i} className="confetti-piece"
@@ -442,18 +535,12 @@ function CelebrationScreen({ day, intensity, appState, onHome }) {
       </div>
 
       <div className="max-w-md w-full mx-auto px-4 pt-16 pb-10 text-center">
-
-        {/* Trophy */}
         <div className="pop-in" style={{fontSize:80,marginBottom:16,display:'block',lineHeight:1}}>🎉</div>
-
-        {/* Main message */}
         <h1 className="text-3xl font-bold mb-2" style={{color:'#e2e8f0'}}>{day.name} Complete!</h1>
         <p className="text-lg mb-8" style={{color:'#94a3b8'}}>{day.subtitle}</p>
 
-        {/* Summary card */}
         <div className="rounded-2xl p-6 mb-6 text-left" style={{background:'#16213e',border:'1px solid rgba(255,255,255,0.07)'}}>
           <div className="text-sm font-semibold mb-4 text-center" style={{color:'#94a3b8'}}>WORKOUT SUMMARY</div>
-
           <div className="flex items-center justify-between py-3" style={{borderBottom:'1px solid rgba(255,255,255,0.06)'}}>
             <span className="text-sm" style={{color:'#94a3b8'}}>Exercises completed</span>
             <span className="font-bold" style={{color:'#00d4aa'}}>{exCount} exercises ✓</span>
@@ -466,8 +553,6 @@ function CelebrationScreen({ day, intensity, appState, onHome }) {
             <span className="text-sm" style={{color:'#94a3b8'}}>This week</span>
             <span className="font-semibold" style={{color:allDone?'#22c55e':'#e2e8f0'}}>{completedCount}/3 sessions</span>
           </div>
-
-          {/* Mini progress */}
           <div className="mt-3 flex gap-2">
             {[EXERCISES.dayA, EXERCISES.dayB, EXERCISES.dayC].map(d => {
               const done = completedDays[d.id];
@@ -481,7 +566,6 @@ function CelebrationScreen({ day, intensity, appState, onHome }) {
           </div>
         </div>
 
-        {/* Encouragement */}
         <div className="rounded-2xl px-5 py-4 mb-8" style={{background: allDone?'rgba(34,197,94,0.1)':'rgba(0,212,170,0.08)',border:`1px solid ${allDone?'rgba(34,197,94,0.3)':'rgba(0,212,170,0.2)'}`}}>
           <p className="text-base font-semibold" style={{color:allDone?'#22c55e':'#00d4aa'}}>{weekMessage}</p>
           {allDone && <p className="text-sm mt-1" style={{color:'#94a3b8'}}>You completed all 3 sessions this week. That's elite consistency! 🔥</p>}
@@ -500,7 +584,7 @@ function CelebrationScreen({ day, intensity, appState, onHome }) {
 /* ═══════════════════════════════════════════════════════════════════
    WORKOUT SCREEN
 ═══════════════════════════════════════════════════════════════════ */
-function WorkoutScreen({ day, intensity: initialIntensity, onBack, onComplete }) {
+function WorkoutScreen({ day, intensity: initialIntensity, profile, onBack, onComplete }) {
   const totalSteps = day.exercises.length + 2;
   const [step, setStep] = useState(0);
   const [currentIntensity, setCurrentIntensity] = useState(
@@ -636,13 +720,28 @@ function WorkoutScreen({ day, intensity: initialIntensity, onBack, onComplete })
           const sets = tier.sets;
           const setArr = checkedSets[exerciseIndex] || Array(sets).fill(false);
           const checkedCount = setArr.slice(0,sets).filter(Boolean).length;
+          const weightSuggestion = currentExercise.weights?.[profile.gender]?.[profile.level];
           return (
             <div>
               <h2 className="text-2xl font-bold mb-2" style={{color:'#e2e8f0'}}>{currentExercise.name}</h2>
-              <div className="flex flex-wrap gap-2 mb-5">
+              <div className="flex flex-wrap gap-2 mb-4">
                 <span className="text-sm px-3 py-1 rounded-full" style={{background:'rgba(255,255,255,0.07)',color:'#94a3b8'}}>{currentExercise.muscleEmoji} {currentExercise.muscle}</span>
                 <span className="text-sm px-3 py-1 rounded-full" style={{background:'rgba(255,255,255,0.07)',color:'#94a3b8'}}>🏋️ {currentExercise.equipment}</span>
               </div>
+
+              {/* Weight Recommendation */}
+              {weightSuggestion && (
+                <div className="rounded-xl px-4 py-3 mb-4 flex items-center gap-3"
+                  style={{background:'rgba(0,212,170,0.08)',border:'1px solid rgba(0,212,170,0.3)'}}>
+                  <span style={{fontSize:20}}>⚖️</span>
+                  <div>
+                    <div className="text-xs font-semibold uppercase tracking-wider mb-0.5" style={{color:'rgba(0,212,170,0.7)'}}>
+                      Suggested weight · {GENDER_LABELS[profile.gender]} · {LEVEL_LABELS[profile.level]}
+                    </div>
+                    <div className="text-base font-bold" style={{color:'#00d4aa'}}>{weightSuggestion}</div>
+                  </div>
+                </div>
+              )}
 
               {/* Sets × Reps + tracker */}
               <div className="rounded-2xl p-5 mb-4" style={{background:'#16213e',border:'1px solid rgba(255,255,255,0.06)'}}>
@@ -673,27 +772,33 @@ function WorkoutScreen({ day, intensity: initialIntensity, onBack, onComplete })
                 </div>
               </div>
 
-              {/* Form */}
-              <div className="rounded-2xl p-5 mb-4" style={{background:'#16213e',border:'1px solid rgba(255,255,255,0.06)'}}>
-                <div className="text-xs font-semibold mb-2 uppercase tracking-widest" style={{color:'#94a3b8'}}>📋 How to do it</div>
-                <p className="text-base leading-relaxed mb-4" style={{color:'#e2e8f0'}}>{currentExercise.form}</p>
-                <a href={currentExercise.youtubeLink} target="_blank" rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-semibold tap-target"
-                  style={{background:'rgba(255,0,0,0.15)',color:'#ff6b6b',border:'1px solid rgba(255,0,0,0.25)',textDecoration:'none',display:'flex'}}>
-                  ▶ Watch Demo on YouTube
-                </a>
+              {/* GIF + Cue */}
+              <div className="rounded-2xl overflow-hidden mb-4" style={{background:'#16213e',border:'1px solid rgba(255,255,255,0.06)'}}>
+                {currentExercise.gifUrl
+                  ? <img src={currentExercise.gifUrl} alt={currentExercise.name}
+                      style={{width:'100%',maxHeight:300,objectFit:'contain',background:'#0f1929',display:'block'}}
+                      loading="lazy" />
+                  : <div className="flex flex-col items-center justify-center py-8" style={{background:'#0f1929'}}>
+                      <span style={{fontSize:52}}>{currentExercise.muscleEmoji}</span>
+                      <p className="text-xs mt-2" style={{color:'#4a5a6a'}}>Exercise demo</p>
+                    </div>
+                }
+                <div className="px-4 py-3">
+                  <p className="text-sm" style={{color:'#94a3b8',fontStyle:'italic'}}>💡 {currentExercise.cue}</p>
+                </div>
               </div>
+
+              {/* YouTube */}
+              <a href={currentExercise.youtubeLink} target="_blank" rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-semibold tap-target mb-4"
+                style={{background:'rgba(255,0,0,0.15)',color:'#ff6b6b',border:'1px solid rgba(255,0,0,0.25)',textDecoration:'none',display:'flex'}}>
+                ▶ Watch Demo on YouTube
+              </a>
 
               {/* Mistake */}
-              <div className="rounded-2xl p-4 mb-4" style={{background:'rgba(245,158,11,0.08)',border:'1px solid rgba(245,158,11,0.25)'}}>
+              <div className="rounded-2xl p-4" style={{background:'rgba(245,158,11,0.08)',border:'1px solid rgba(245,158,11,0.25)'}}>
                 <div className="text-sm font-semibold mb-1" style={{color:'#f59e0b'}}>⚠️ Common mistake</div>
                 <p className="text-sm leading-relaxed" style={{color:'#d4a04a'}}>{currentExercise.mistake}</p>
-              </div>
-
-              {/* Alternative */}
-              <div className="rounded-2xl p-4" style={{background:'rgba(96,165,250,0.08)',border:'1px solid rgba(96,165,250,0.2)'}}>
-                <div className="text-sm font-semibold mb-1" style={{color:'#60a5fa'}}>🔄 Equipment busy? Try instead:</div>
-                <p className="text-sm leading-relaxed" style={{color:'#93c5fd'}}>{currentExercise.alternative}</p>
               </div>
             </div>
           );
@@ -808,6 +913,12 @@ function App() {
   const [screen, setScreen] = useState('home');
   const [selectedDay, setSelectedDay] = useState(null);
   const [intensity, setIntensity] = useState('normal');
+  const [profile, setProfile] = useState(() => loadProfile());
+
+  const handleProfileChange = (newProfile) => {
+    setProfile(newProfile);
+    saveProfile(newProfile);
+  };
 
   const [appState, setAppState] = useState(() => {
     const stored = loadState();
@@ -821,7 +932,7 @@ function App() {
     return fresh;
   });
 
-  const markComplete = (dayId, intensityVal) => {
+  const markComplete = (dayId) => {
     const newCompletedDays = { ...appState.completedDays, [dayId]: true };
     const allDone = ['dayA','dayB','dayC'].every(id => newCompletedDays[id]);
     const newStreak = allDone ? (appState.streak||0) + 1 : (appState.streak||0);
@@ -832,13 +943,13 @@ function App() {
   };
 
   const handleWorkoutComplete = () => {
-    const updated = markComplete(selectedDay.id, intensity);
+    const updated = markComplete(selectedDay.id);
     setAppState(updated);
     setScreen('celebration');
   };
 
   const handleRecoveryComplete = () => {
-    const updated = markComplete(selectedDay.id, intensity);
+    const updated = markComplete(selectedDay.id);
     setAppState(updated);
     setScreen('celebration');
   };
@@ -848,7 +959,7 @@ function App() {
   return (
     <>
       {screen==='home' && (
-        <HomeScreen appState={appState} onSelectDay={day=>{setSelectedDay(day);setScreen('checkin');}} />
+        <HomeScreen appState={appState} profile={profile} onProfileChange={handleProfileChange} onSelectDay={day=>{setSelectedDay(day);setScreen('checkin');}} />
       )}
       {screen==='checkin' && (
         <CheckInScreen day={selectedDay} onStart={i=>{setIntensity(i);setScreen('workout');}} onBack={goHome} />
@@ -857,7 +968,7 @@ function App() {
         <RecoveryScreen intensity={intensity} day={selectedDay} onComplete={handleRecoveryComplete} onBack={()=>setScreen('checkin')} />
       )}
       {screen==='workout' && intensity!=='recovery' && intensity!=='rest' && (
-        <WorkoutScreen day={selectedDay} intensity={intensity} onBack={()=>setScreen('checkin')} onComplete={handleWorkoutComplete} />
+        <WorkoutScreen day={selectedDay} intensity={intensity} profile={profile} onBack={()=>setScreen('checkin')} onComplete={handleWorkoutComplete} />
       )}
       {screen==='celebration' && (
         <CelebrationScreen day={selectedDay} intensity={intensity} appState={appState} onHome={goHome} />
